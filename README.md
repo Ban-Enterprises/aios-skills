@@ -26,10 +26,13 @@ Kontrakt: [`docs/skill-contract.md`](docs/skill-contract.md) · routing:
 | [reddit](skills/reddit/) | Skill | Szukaj i analizuj dyskusje na Reddit (zero API key) | Darmowy |
 | [academic](skills/academic/) | Skill | Publikacje naukowe — OpenAlex 250M+, bez API key | Darmowy |
 | [firecrawl](skills/firecrawl/) | Skill | Scraping i research stron WWW (JS, PDF, crawl) | Darmowy |
+| [defuddle](skills/defuddle/) | Skill | Treść pojedynczej strony HTML jako czysty Markdown | Darmowy |
 | [supadata](skills/supadata/) | Skill | Transkrypty video i social — YouTube, TikTok, IG, X, FB | Darmowy |
 | [diagram](skills/diagram/) | Skill | Diagramy architektury w D2 → PNG | Darmowy |
 | [excalidraw](skills/excalidraw/) | Skill | Diagramy z analizy codebase (`.excalidraw`) | Darmowy |
 | [notion-page-builder](skills/notion-page-builder/) | Skill | Strony Notion (wymaga Notion MCP na hoście) | Darmowy |
+| [obsidian-cli](skills/obsidian-cli/) | Skill | Wyszukiwanie i zarządzanie notatkami w Obsidian przez CLI | Darmowy |
+| [obsidian-markdown](skills/obsidian-markdown/) | Skill | Wikilinki, osadzenia, callouty i właściwości notatek Obsidian | Darmowy |
 | [brainstorm](skills/brainstorm/) | Command | Strategiczna eksploracja pomysłów | Premium (stub) |
 | [deep-research](skills/deep-research/) | Command | Multi-agentowy research na wielu platformach | Premium (stub) |
 | [ui-ux-pro-max](skills/ui-ux-pro-max/) | Skill | Decyzje UI/UX — style, palety, fonty | Premium (stub) |
@@ -102,6 +105,7 @@ Walidacja katalogu:
 ```bash
 python3 -m pip install -r requirements-dev.txt
 python3 scripts/check-skills.py
+python3 -m unittest discover -s tests
 ```
 
 Checker uruchamia oficjalną walidację `skills-ref`, sprawdza `catalog.yaml`,
@@ -140,6 +144,8 @@ Więcej: [cyfrowyogarniacz.pl](https://cyfrowyogarniacz.pl)
 ## Licencja
 
 MIT — rób co chcesz. Atrybucja mile widziana.
+
+Skille Obsidian i Defuddle bazują na [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) autorstwa Steph Ango. Każdy zachowuje licencję MIT w swoim katalogu.
 
 ---
 
