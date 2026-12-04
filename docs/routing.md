@@ -9,7 +9,8 @@ Kolumny: intent użytkownika → zwycięzca → przegrani (NIE do).
 | Start sesji, orientacja w projekcie | `prime` | `status` (status = szybki odczyt w trakcie, nie bootstrap) |
 | Szybki stan w trakcie pracy | `status` | `prime` (nie ładuj pełnego bootstrapu) |
 | Koniec dnia, zapisz ciągłość | `end-session` | — |
-| Ściągnij / zescrapuj stronę, docs, PDF z URL, JS/SPA | `firecrawl` | `supadata` (web_* to zapas, nie default), `academic`, `reddit` |
+| Wyciągnij czysty Markdown z pojedynczej publicznej strony HTML | `defuddle` | `firecrawl` (fallback, gdy potrzebne jest renderowanie JS) |
+| Ogólny scraping, crawl wielu stron, PDF z URL, JS/SPA | `firecrawl` | `defuddle`, `supadata` (web_* to zapas, nie default), `academic`, `reddit` |
 | Transkrypt YouTube / TikTok / IG / X / FB, metadane kanału | `supadata` | `firecrawl` |
 | Dyskusja na Reddit | `reddit` | `firecrawl`, `supadata` (ich scrape pada na reddit.com) |
 | Paper, DOI, cytowania, PDF spoza paywalla (OpenAlex) | `academic` | news, blogi, transkrypty |
@@ -19,6 +20,8 @@ Kolumny: intent użytkownika → zwycięzca → przegrani (NIE do).
 | Działający kod UI (landing, app) | `frontend-design` (stub bez biblioteki przykładów) | `ui-ux-pro-max` jako jedyne źródło kodu |
 | Decyzje UX: paleta, font, review, a11y | `ui-ux-pro-max` (stub) | nie generuje pełnego frontu |
 | Strona w Notion | `notion-page-builder` | wymaga MCP Notion na hoście; nie do HTML/React |
+| Wyszukaj, odczytaj lub zmień dane w vaultcie Obsidian przez CLI | `obsidian-cli` | `obsidian-markdown` (składnia treści notatki) |
+| Napisz lub popraw treść w składni Obsidian Markdown | `obsidian-markdown` | `obsidian-cli` (operacje na vaultcie) |
 | Nowy API / integracja | `new-capability` (stub + zasada: MCP z marketplace to nie skill) | — |
 | Styl tekstu, anti-slop | `writing-style` | nie narzuca stylu na kod i diffy |
 | Strategiczny kierunek biznesu | `brainstorm` (stub) | nie jest research pipeline |

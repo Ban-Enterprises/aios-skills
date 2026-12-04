@@ -29,6 +29,14 @@ skills:
     verified: false
     aios: true
     aios_layer: intelligence
+  defuddle:
+    type: skill
+    category: research
+    pricing: free
+    completeness: full
+    verified: false
+    aios: true
+    aios_layer: intelligence
   diagram:
     type: skill
     category: visual
@@ -85,6 +93,22 @@ skills:
     verified: false
     aios: true
     aios_layer: build
+  obsidian-cli:
+    type: skill
+    category: productivity
+    pricing: free
+    completeness: full
+    verified: false
+    aios: true
+    aios_layer: context
+  obsidian-markdown:
+    type: skill
+    category: productivity
+    pricing: free
+    completeness: full
+    verified: false
+    aios: true
+    aios_layer: context
   prime:
     type: command
     category: session

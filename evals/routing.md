@@ -14,12 +14,15 @@ Legenda: **hit** = ten skill, **miss** = nie ten, **conflict** = para, w której
 | Zakończ sesję i zapisz stan | `end-session` |
 | Zescrapuj https://docs.example.com/pricing do markdown | `firecrawl` |
 | Crawlnij całą sekcję /docs | `firecrawl` |
+| Wyciągnij treść artykułu z https://example.com/blog/post do czystego Markdown, bez menu i reklam | `defuddle` |
 | Daj transkrypt z tego filmu na YouTube | `supadata` |
 | Co ludzie na r/SaaS mówią o wycenie agencji? | `reddit` |
 | Znajdź papers o LLM-as-judge i darmowe PDF | `academic` |
 | Narysuj architekturę w D2 i wyrenderuj PNG | `diagram` |
 | Wygeneruj plik .excalidraw z analizy tego repo | `excalidraw` |
 | Zbuduj stronę Notion jako lead magnet | `notion-page-builder` |
+| Znajdź w vaultcie Obsidian wszystkie otwarte zadania z dzisiejszej notatki przez CLI | `obsidian-cli` |
+| Przygotuj treść notatki Obsidian z wikilinkiem i zwijanym calloutem | `obsidian-markdown` |
 | Napisz ten newsletter bez AI slop | `writing-style` |
 | Dodaj capability do oficjalnego API tej usługi | `new-capability` |
 
@@ -29,6 +32,9 @@ Legenda: **hit** = ten skill, **miss** = nie ten, **conflict** = para, w której
 |--------|-----|
 | Daj transkrypt z YouTube | `firecrawl` |
 | Zescrapuj docs.example.com | `supadata` |
+| Wyciągnij treść artykułu z https://example.com/blog/post do czystego Markdown, bez menu i reklam | `firecrawl` |
+| Przejdź wszystkie podstrony w /docs aplikacji JS | `defuddle` |
+| Dodaj zwykły frontmatter do dokumentu Markdown poza Obsidianem | `obsidian-markdown`, `obsidian-cli` |
 | Co na Reddit o X? | `firecrawl`, `supadata` |
 | Znajdź paper o transformerach | `firecrawl` |
 | Poprawa samego kerningu i kontrastu, bez kodu | `frontend-design` |

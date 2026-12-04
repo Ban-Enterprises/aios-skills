@@ -5,6 +5,7 @@ description: >
   Scrape URL, fetch page, read article, research online, search the web, crawl docs,
   extract data from site, PDF from URL, competitor research, browse, web research.
   Radzi sobie z JS/SPA, ochroną botów (Cloudflare), PDF/docx i crawlowaniem wielu stron.
+  Do wyciągnięcia samej treści jednej publicznej strony HTML użyj skillu defuddle.
   NIE do transkryptów YouTube/TikTok/IG/X/FB — skill supadata.
   NIE do Reddit — skill reddit. NIE do papers/DOI — skill academic.
 license: MIT
@@ -20,6 +21,7 @@ CLI do scrapingu WWW — zamienia dowolny URL w czysty markdown gotowy dla LLM. 
 
 ## Kiedy nie
 
+- Czysty Markdown z jednej publicznej strony HTML — skill `defuddle`. Użyj Firecrawl, gdy Defuddle nie odczyta strony lub potrzebne jest renderowanie JS.
 - Transkrypty YouTube / TikTok / IG / X / FB — skill `supadata`.
 - Reddit — skill `reddit` (scrape reddit.com tu pada).
 - Papers, DOI, graf cytowań — skill `academic`.
@@ -133,7 +135,7 @@ Każdy scrape/crawl kosztuje kredyty. Saldo: `firecrawl --status` lub `firecrawl
 
 | Need                                 | Tool                                        |
 | ------------------------------------ | ------------------------------------------- |
-| Any webpage / article / docs         | **Firecrawl** (this skill)                  |
+| Clean Markdown from one public HTML page | **Defuddle**, with Firecrawl as fallback |
 | PDF or docx from a URL               | **Firecrawl** (only tool that handles docs) |
 | JS-heavy or bot-blocked site         | **Firecrawl browser**                       |
 | YouTube / TikTok / social transcript | **Supadata**                                |
